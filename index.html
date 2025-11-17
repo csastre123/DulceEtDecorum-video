@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Dulce Et Decorum - Video Hover</title>
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+      width: 100%;
+      height: 100%;
+      background-color: black;
+    }
+
+    video {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+  </style>
+</head>
+<body>
+  <video id="miVideo" muted>
+    <source src="https://dl.dropboxusercontent.com/scl/fi/dq8qno4dflsfc9zeaa1n6/DulceEtDecorum.mp4?rlkey=g30279c5yg3j0vyle5gm1onqa&st=m4d3aeau" type="video/mp4">
+    Tu navegador no soporta el video HTML5.
+  </video>
+
+  <script>
+    const video = document.getElementById("miVideo");
+
+    video.addEventListener("mouseenter", () => {
+      video.play();
+    });
+
+    video.addEventListener("mouseleave", () => {
+      video.pause();
+      video.currentTime = 0;
+    });
+  </script>
+</body>
+</html>
